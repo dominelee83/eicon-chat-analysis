@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f0eee9">
 <title>e-ICON 팀 채팅의 통시적 임베딩·수렴 분석 (v2) | 이용한</title>
 <link rel="stylesheet" href="assets/deck.css">
 </head>
 <body>
-<div id="progress"></div>
 <div id="viewport"><div id="deck">
 
 <!-- 1 Title -->
-<section class="slide title-slide" data-title="표지">
+<section class="slide title-slide" data-title="표지" data-sec="개요">
   <div class="kicker">연구 분석 보고 · v2 · 탐색적 분석</div>
   <h1>결선 팀은 학생이 더 많이 말했다</h1>
   <p class="lead" style="margin-top:22px;max-width:1200px">e-ICON 국제 청소년 팀 채팅의 통시적 임베딩·수렴 분석<br><span class="en">Diachronic embedding and convergence analysis of team chats</span></p>
@@ -35,7 +35,7 @@
 </section>
 
 <!-- 3 Background -->
-<section class="slide" data-title="배경">
+<section class="slide" data-title="배경" data-sec="배경">
   <div class="kicker">배경</div>
   <h2>협력학습에서 '함께 비슷해지는 것'을 어떻게 잴까</h2>
   <div class="body grid3" style="display:grid;align-content:center">
@@ -59,7 +59,7 @@
       </ul>
     </div>
     <div class="side" style="width:480px">
-      <div class="card" style="background:#eef4fc"><h3>이 연구의 질문</h3><p>멘토가 함께한 다국적 청소년 대회 팀의 채팅에서, 기준선과 함께 본 임베딩 지표가 <b>대회 단계 구조</b>와 <b>결선 여부</b>를 포착하는가?</p></div>
+      <div class="card" data-hi><h3>이 연구의 질문</h3><p>멘토가 함께한 다국적 청소년 대회 팀의 채팅에서, 기준선과 함께 본 임베딩 지표가 <b>대회 단계 구조</b>와 <b>결선 여부</b>를 포착하는가?</p></div>
       <div class="card"><h3>가까운 선행연구</h3><p style="font-size:19px">온라인 해커톤에서는 체크포인트 무렵 소통이 늘었고 <span class="small">(Schulten et al., 2022)</span>, 온라인 멘토 상호작용은 덜 자발적이었다 <span class="small">(Mendes et al., 2022)</span>. 다만 멘토가 있는 청소년 대회 팀 메신저 채팅은 찾지 못했다.</p></div>
     </div>
   </div>
@@ -67,7 +67,7 @@
 </section>
 
 <!-- 5 Data -->
-<section class="slide" data-title="자료">
+<section class="slide" data-title="자료" data-sec="자료·방법">
   <div class="kicker">자료 · 제15회 e-ICON World Contest (2025)</div>
   <h2>WhatsApp·Telegram 단체 채팅, 11팀</h2>
   <div class="body" style="flex-direction:column;justify-content:center;gap:56px">
@@ -78,7 +78,7 @@
       <div class="stat"><div class="big acc">2,206</div><div class="bigl"><b>발화 단위 (주분석)</b><br>5분 병합 2,208 − 붙여넣은 로그 2</div></div>
     </div>
     <p class="note">모든 화자는 가명: 학생 <b>H3_S1</b>, 언어·기술 멘토 <b>LM01 / TM01</b>, 학교 지도교사 <b>H4_T1</b> 형식. 대화 본문은 이 발표에 인용하지 않음.</p>
-    <div class="note" style="background:#eef4fc;display:flex;flex-direction:column;gap:8px">
+    <div class="note" data-hi style="display:flex;flex-direction:column;gap:8px">
       <p style="font-size:19px;color:var(--ink)"><b>개인정보 처리</b> · Google Colab 실행용 노트북(<code>analysis_colab.ipynb</code>, 출력 제거)과 별도 첨부 데이터(<code>eicon_messages_deid.csv</code>)는 참가자 실명·별명을 가명 코드로 바꾸고, 학교명·전화번호·이메일·비밀번호·개인 URL 등 개인정보를 삭제·마스킹함.</p>
       <p style="font-size:19px">공개 GitHub 저장소에는 발표자료·PDF·실행 노트북(코드)과 집계 결과만 올리고, 채팅 원문 CSV는 포함하지 않음.</p>
     </div>
@@ -134,7 +134,7 @@
       <div class="arrow">›</div>
       <div class="step"><div class="n">04</div><h3>지표</h3><p>drift, 거리, 수렴, 정렬, Gini</p><div class="more">drift = 1 − cos(인접 단계 centroid). 학생–멘토 거리, 학생 간 평균 pairwise 수렴, 의미·어휘 정렬, 담화 다양성, 30분 화자 교대 네트워크.</div></div>
       <div class="arrow">›</div>
-      <div class="step" style="background:#eef4fc"><div class="n">05</div><h3>순열 검정</h3><p>두 기준선, 블록 순열, BH</p><div class="more">drift는 두 가지 기준선 z (200회). 결선 비교는 팀 단위 정확 순열 210가지와 멘토 그룹 블록 순열 120가지. BH는 주지표·탐색 지표 묶음 안에서. 소표본 보정 Gini.</div></div>
+      <div class="step" data-hi><div class="n">05</div><h3>순열 검정</h3><p>두 기준선, 블록 순열, BH</p><div class="more">drift는 두 가지 기준선 z (200회). 결선 비교는 팀 단위 정확 순열 210가지와 멘토 그룹 블록 순열 120가지. BH는 주지표·탐색 지표 묶음 안에서. 소표본 보정 Gini.</div></div>
     </div>
     <p class="small">평균 중심화 근거: Ethayarajh (2019) · 모든 코사인은 중심화 공간 값이므로 거리가 1을 넘을 수 있음</p>
   </div>
@@ -155,7 +155,7 @@
 </section>
 
 <!-- 10 RQ1 heatmaps -->
-<section class="slide" data-title="RQ1 drift">
+<section class="slide" data-title="RQ1 drift" data-sec="RQ1">
   <div class="kicker">RQ1 · 단계별 의미 변화 · 셀에 마우스를 올리면 값이 보입니다</div>
   <h2 style="margin-bottom:16px">가장 큰 전환은 오프라인 캠프 시작 (P3→P4)</h2>
   <div class="ixwrap ixc" data-ix="drift"><p class="cite">팀 과제의 중간 전환 <span>(Gersick, 1988)</span>, 집단 발달 단계 <span>(Tuckman, 1965; Tuckman &amp; Jensen, 1977)</span>, 해커톤 체크포인트 무렵 소통 증가 <span>(Schulten et al., 2022)</span>와 맥이 닿는다. 온라인에서 대면으로 바뀌는 효과를 직접 검정한 연구는 찾지 못했다.</p></div>
@@ -168,10 +168,10 @@
   <h2>'기준선을 넘었다'는 기준선 정의에 달려 있다</h2>
   <div class="body" style="gap:40px">
     <div class="col" style="flex:1.25"><div class="fig" data-chart="drift"></div>
-      <p class="small" style="text-align:center"><span style="display:inline-block;width:14px;height:14px;background:#0066cc;border-radius:3px;vertical-align:-1px"></span> (a) 팀 전체 섞기 z &gt; 2 팀 수 &nbsp; <span style="display:inline-block;width:14px;height:14px;background:#9cc3ea;border-radius:3px;vertical-align:-1px"></span> (b) 인접 두 단계 풀링 z &gt; 2 팀 수 &nbsp; 회색: 분석 가능한 셀 수</p></div>
+      <p class="small" style="text-align:center"><span class="sw" style="background:#1d1d1f"></span> (a) 팀 전체 섞기 z &gt; 2 팀 수 &nbsp; <span class="sw" style="background:#a8a49a"></span> (b) 인접 두 단계 풀링 z &gt; 2 팀 수 &nbsp; 회색: 분석 가능한 셀 수</p></div>
     <div class="side" style="width:440px;gap:26px">
       <div class="stat"><div class="big acc">31%</div><div class="bigl">(a) 팀 전체 섞기: 49셀 중 15셀</div></div>
-      <div class="stat"><div class="big" style="color:#7fb0e3">78%</div><div class="bigl">(b) 인접 두 단계 풀링: 49셀 중 38셀</div></div>
+      <div class="stat"><div class="big oth">78%</div><div class="bigl">(b) 인접 두 단계 풀링: 49셀 중 38셀</div></div>
       <p class="warnnote">두 정의 모두에서 <b>P3→P4가 가장 크다.</b> v1의 "70%, P3→P4 전 팀 초과"는 (b)만 쓴 결과라 철회.</p>
     </div>
   </div>
@@ -179,7 +179,7 @@
 </section>
 
 <!-- 12 RQ2 mentor share -->
-<section class="slide" data-title="RQ2 멘토 비중">
+<section class="slide" data-title="RQ2 멘토 비중" data-sec="RQ2">
   <div class="kicker">RQ2 · 학생–멘토 관계 · 멘토 발화 비중 (발화 단위 기준)</div>
   <h2 style="margin-bottom:16px">멘토 비중은 P2–P3에서 가장 높았고, 결선팀은 대부분 단계에서 낮았다</h2>
   <div class="ixwrap ixc" data-ix="mentor"><p class="cite">비계 연구의 기준은 지원의 양 자체보다 지원이 줄어들며 책임이 학생에게 넘어가는가이다 <span>(Wood, Bruner, &amp; Ross, 1976; Puntambekar &amp; Hübscher, 2005; van de Pol et al., 2010)</span>. 멘토 비중과 학생 주도성을 직접 잇는 양적 근거는 찾은 범위에서 적다.</p></div>
@@ -197,7 +197,7 @@
 </section>
 
 <!-- 14 RQ3 headline -->
-<section class="slide" data-title="RQ3 핵심">
+<section class="slide" data-title="RQ3 핵심" data-sec="RQ3">
   <div class="kicker">RQ3 · 결선 vs 비결선 · 가장 일관된 신호</div>
   <h2>결선팀은 학생 한 명이 훨씬 많이 말했다</h2>
   <div class="body" style="align-items:center;gap:80px">
@@ -266,7 +266,7 @@
 </section>
 
 <!-- 18 Convergence -->
-<section class="slide" data-title="수렴 기준선">
+<section class="slide" data-title="수렴 기준선" data-sec="RQ4">
   <div class="kicker">RQ4 · 의미 수렴의 타당도 · 팀×단계 셀 (점에 마우스를 올리면 값이 보입니다)</div>
   <h2 style="margin-bottom:16px">학생들은 우연보다 서로 <span class="acc">덜</span> 비슷하게 말했다</h2>
   <div class="ixwrap ixc" data-ix="conv"><p class="cite">정렬·수렴의 기준선(화자 섞기 대 대리 상대)에 합의된 최선은 없다 <span>(Duran et al., 2019)</span>. 코사인은 일부 차원이 지배하고 단어 빈도·모델에 따라 달라진다 <span>(Timkey &amp; van Schijndel, 2021; Zhou et al., 2022; Steck et al., 2024)</span>.</p></div>
@@ -282,7 +282,7 @@
 </section>
 
 <!-- 20 Comparison table -->
-<section class="slide" data-title="독립 분석과의 비교">
+<section class="slide" data-title="독립 분석과의 비교" data-sec="v1 → v2">
   <div class="kicker">독립 분석과의 비교 · v1 → v2</div>
   <h2>같은 자료를 따로 분석한 연구팀과 대조해 고친 것</h2>
   <div class="body" style="flex-direction:column;justify-content:center">
@@ -308,13 +308,13 @@
   <div class="body grid3" style="display:grid;align-content:center">
     <div class="card"><span class="tag">받아들임</span><ul class="clean"><li>셀별 기준선 z</li><li>엄격한 최소 단위</li><li>붙여넣은 로그 처리</li><li>링크 전용 메시지 민감도</li><li>멘토 그룹 의존성 지적</li></ul></div>
     <div class="card"><span class="tag">유지</span><ul class="clean"><li>e5 다국어 문장 임베딩 유지: LSA는 불용어 설정만 바꿔도 팀 순위 상관 0.72, e5와의 상관 0.32 이하</li><li>결선 라벨은 공식 발표 사용</li><li>팀 단위 검정과 효과크기 보고</li></ul></div>
-    <div class="card" style="background:#eef4fc"><span class="tag">양쪽 일치</span><ul class="clean"><li>P3→P4 전이가 가장 큼</li><li>학생 수렴은 오르지 않고 화자 섞기 기준선보다 낮음</li><li>학생–멘토 거리는 P3에서 최대</li><li>결선팀: 학생 참여↑, 멘토 비중↓</li></ul></div>
+    <div class="card" data-hi><span class="tag">양쪽 일치</span><ul class="clean"><li>P3→P4 전이가 가장 큼</li><li>학생 수렴은 오르지 않고 화자 섞기 기준선보다 낮음</li><li>학생–멘토 거리는 P3에서 최대</li><li>결선팀: 학생 참여↑, 멘토 비중↓</li></ul></div>
   </div>
   <div class="src">출처: 분석 설명자료 v2 §8</div>
 </section>
 
 <!-- 22 Limitations -->
-<section class="slide" data-title="한계">
+<section class="slide" data-title="한계" data-sec="논의">
   <div class="kicker">한계</div>
   <h2>해석할 때 꼭 함께 말해야 할 한계</h2>
   <div class="body grid3" style="display:grid;gap:24px 36px;align-content:center">
@@ -366,7 +366,7 @@
 </section>
 
 <!-- 25 References A -->
-<section class="slide" data-title="참고문헌 1">
+<section class="slide" data-title="참고문헌 1" data-sec="참고문헌">
   <div class="kicker">참고문헌 1 · 방법 설계와 개념의 근거</div>
   <ol class="refs" style="margin-top:8px">
     <li>Ethayarajh, K. (2019). How contextual are contextualized word representations? Comparing the geometry of BERT, ELMo, and GPT-2 embeddings. <i>Proceedings of EMNLP-IJCNLP 2019</i>, 55–65. <a href="https://doi.org/10.18653/v1/D19-1006" target="_blank" rel="noopener">https://doi.org/10.18653/v1/D19-1006</a></li>
@@ -450,7 +450,7 @@
 </section>
 
 <!-- 28 Closing -->
-<section class="slide title-slide" data-title="마무리">
+<section class="slide title-slide dark" data-title="마무리" data-sec="정리">
   <div class="kicker">정리</div>
   <h1>결선 팀은 학생이 더 많이 말했다.<br><span style="color:var(--mute)">새 임베딩 지표는 두 집단을 가르지 못했다.</span></h1>
   <div class="divline"></div>
@@ -463,6 +463,7 @@
 <script src="assets/data/data.js"></script>
 <script src="assets/charts.js"></script>
 <script src="assets/interactive.js"></script>
+<script src="assets/glossary.js"></script>
 <script src="assets/deck.js"></script>
 </body>
 </html>
