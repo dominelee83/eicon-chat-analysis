@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-ICON 팀 채팅의 통시적 임베딩·수렴 분석 (v2) | 이용한</title>
+<link rel="stylesheet" href="assets/deck.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="viewport"><div id="deck">
+
+<!-- 1 Title -->
+<section class="slide title-slide" data-title="표지">
+  <div class="kicker">연구 분석 보고 · v2 · 탐색적 분석</div>
+  <h1>결선 팀은 학생이 더 많이 말했다</h1>
+  <p class="lead" style="margin-top:22px;max-width:1200px">e-ICON 국제 청소년 팀 채팅의 통시적 임베딩·수렴 분석<br><span class="en">Diachronic embedding and convergence analysis of team chats</span></p>
+  <div class="divline"></div>
+  <p style="font-size:24px"><b>이용한</b> <span class="en">(Yong-Han Lee)</span> · 박사과정</p>
+  <p class="small" style="margin-top:6px">2026-12-11 · 연구실 미팅 · 분석 설명자료 v2 기준</p>
+</section>
+
+<!-- 2 Takeaway -->
+<section class="slide" data-title="핵심 메시지">
+  <div class="kicker">오늘의 결론</div>
+  <h2>세 가지만 기억해 주세요</h2>
+  <div class="body" style="flex-direction:column;gap:30px;justify-content:center">
+    <div class="grid3">
+      <div class="stat"><div class="big fin">3×</div><div class="bigl"><b>결선 4팀은 학생 1인당 발화가 약 3배</b><br>47.2 대 15.5 단위, Hedges g = 1.36</div></div>
+      <div class="stat"><div class="big" style="color:var(--mute)">≈ 0</div><div class="bigl"><b>새 임베딩 지표는 결선 여부를 구분하지 못함</b><br>drift z g = 0.41, 수렴 z g = −0.37</div></div>
+      <div class="stat"><div class="big acc">n = 10</div><div class="bigl"><b>가설을 만드는 결과, 확증이 아님</b><br>BH 보정 후 유의한 지표 없음 (최소 q = .21)</div></div>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.7, §4</div>
+</section>
+
+<!-- 3 Background -->
+<section class="slide" data-title="배경">
+  <div class="kicker">배경</div>
+  <h2>협력학습에서 '함께 비슷해지는 것'을 어떻게 잴까</h2>
+  <div class="body grid3" style="display:grid;align-content:center">
+    <div class="card"><span class="tag">CSCL</span><h3>지식 수렴 <span class="en">(knowledge convergence)</span></h3><p>공유된 이해를 함께 구성하는 과정.</p><p class="small" style="margin-top:14px">Roschelle &amp; Teasley, 1995; Fischer &amp; Mandl, 2005; Weinberger et al., 2007</p></div>
+    <div class="card"><span class="tag">대화</span><h3>언어 정렬 <span class="en">(alignment)</span></h3><p>대화 상대의 표현에 맞춰 가는 현상. 어휘·구문·의미 수준에서 측정.</p><p class="small" style="margin-top:14px">Pickering &amp; Garrod, 2004; Duran et al., 2024</p></div>
+    <div class="card"><span class="tag">방법</span><h3>통시적 임베딩 <span class="en">(diachronic embeddings)</span></h3><p>시간에 따른 의미 이동을 임베딩 궤적으로 추적. 작은 말뭉치에서는 단계별 재학습 대신 사전학습 문장 임베딩을 씀.</p><p class="small" style="margin-top:14px">Del Tredici et al., 2019; Antoniak &amp; Mimno, 2018</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §6.1, §6.2</div>
+</section>
+
+<!-- 4 Gap -->
+<section class="slide" data-title="연구 공백">
+  <div class="kicker">연구 공백</div>
+  <h2>유사도가 오른다고 수렴이나 성과라고 읽을 수는 없다</h2>
+  <div class="body">
+    <div class="col" style="justify-content:center;gap:26px">
+      <ul class="clean">
+        <li><b>기준선 없는 유사도는 과대해석되기 쉽다.</b> 높은 어휘 정렬은 이해가 아니라 표면적 모방일 수 있다. <span class="small">(Weinberger et al., 2007; French et al., 2025)</span></li>
+        <li><b>의미 정렬이 높다고 팀 성과가 좋지는 않았다.</b> <span class="small">(Duran et al., 2024)</span> 언어 지표는 성과를 예측하지 못했고, 상호적 주고받기만 협업의 질 인식을 예측했다. <span class="small">(Chua et al., 2025)</span></li>
+        <li><b>실제 메신저 채팅 연구는 드물다.</b> 가장 가까운 사례는 학생 팀 28개의 WhatsApp 채팅으로 성적을 예측한 연구. <span class="small">(Apel et al., 2026)</span></li>
+      </ul>
+    </div>
+    <div class="side" style="width:480px">
+      <div class="card" style="background:#eef4fc"><h3>이 연구의 질문</h3><p>멘토가 함께한 다국적 청소년 대회 팀의 채팅에서, 기준선과 함께 본 임베딩 지표가 <b>대회 단계 구조</b>와 <b>결선 여부</b>를 포착하는가?</p></div>
+      <div class="ph"><b>[문헌 보강 자리]</b> 이 맥락(대회·멘토·다국적 청소년 팀)의 선행연구 공백을 뒷받침할 문헌</div>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §6.1–6.2</div>
+</section>
+
+<!-- 5 Data -->
+<section class="slide" data-title="자료">
+  <div class="kicker">자료 · 제15회 e-ICON World Contest (2025)</div>
+  <h2>WhatsApp·Telegram 단체 채팅, 11팀</h2>
+  <div class="body" style="flex-direction:column;justify-content:center;gap:56px">
+    <div class="grid4">
+      <div class="stat"><div class="big">11</div><div class="bigl"><b>팀</b><br>고등부 H1–H10 + 중등부 M5</div></div>
+      <div class="stat"><div class="big">2,906</div><div class="bigl"><b>메시지</b><br>시스템·미디어·삭제 메시지 제외</div></div>
+      <div class="stat"><div class="big">59</div><div class="bigl"><b>화자</b><br>학생·언어/기술 멘토·지도교사</div></div>
+      <div class="stat"><div class="big acc">2,206</div><div class="bigl"><b>발화 단위 (주분석)</b><br>5분 병합 2,208 − 붙여넣은 로그 2</div></div>
+    </div>
+    <p class="note">모든 화자는 가명: 학생 <b>H3_S1</b>, 언어·기술 멘토 <b>LM01 / TM01</b>, 학교 지도교사 <b>H4_T1</b> 형식. 대화 본문은 이 발표에 인용하지 않음.</p>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 머리말, §0, §2</div>
+</section>
+
+<!-- 6 Phases + finalists -->
+<section class="slide" data-title="단계와 결선 정의">
+  <div class="kicker">대회 단계와 성공 기준</div>
+  <h2 style="margin-bottom:20px">활동은 온라인 시작과 오프라인 캠프 무렵에 몰린다</h2>
+  <div class="timeline">
+    <div><b>P0</b><span>~7/6 · 자기소개</span></div>
+    <div><b>P1</b><span>7/7–13 · 온라인 시작</span></div>
+    <div><b>P2</b><span>7/14–20 · 아이디어</span></div>
+    <div><b>P3</b><span>7/21–8/3 · 개발</span></div>
+    <div class="off"><b>P4</b><span>8/4–7 · 오프라인 캠프</span></div>
+    <div class="off"><b>P5</b><span>8/8~ · 시상</span></div>
+  </div>
+  <div class="fig" style="margin:4px 0 10px"><img src="assets/fig/fig01_daily_heatmap.png" alt="Fig 1 팀별 일별 메시지 히트맵"></div>
+  <div style="display:flex;gap:40px;align-items:flex-start">
+    <div style="flex:none"><h3 style="margin-bottom:4px">결선 4팀 <span class="en">(finalists)</span></h3><p><b class="fin">H4</b> 1등 · <b class="fin">H3</b> 2등 · <b class="fin">H10, H2</b> 3등</p></div>
+    <div style="flex:1"><p class="small">공식 고등부 수상 목록과 본선 팀 코드 공지를 대조 (2026-12-11 접속 확인). 팀 특징은 결과 공지 전(2025-08-08 12:00 KST 이전) 자료로 계산.<br>
+    <a href="https://e-icon.or.kr/ko/15회-대회/" target="_blank" rel="noopener">https://e-icon.or.kr/ko/15회-대회/</a> · <a href="https://e-icon.or.kr/en/공지사항-old/?mod=document&amp;uid=572" target="_blank" rel="noopener">https://e-icon.or.kr/en/공지사항-old/?mod=document&amp;uid=572</a></p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 머리말, §0, §2, Fig 1. 단계 내용 이름은 §3.4·§3.6 서술에서 가져옴</div>
+</section>
+
+<!-- 7 RQs -->
+<section class="slide" data-title="연구 문제">
+  <div class="kicker">연구 문제</div>
+  <h2>네 가지 질문</h2>
+  <div class="body grid2" style="display:grid;align-content:center;gap:28px 48px">
+    <div class="card"><span class="tag">RQ1</span><h3>단계별 담화 변화</h3><p>인접 단계 사이 팀 담화의 의미 중심이 얼마나 이동하는가? (drift)</p></div>
+    <div class="card"><span class="tag">RQ2</span><h3>학생–멘토 관계</h3><p>멘토 발화 비중과 학생–멘토 의미 거리는 단계에 따라 어떻게 변하는가?</p></div>
+    <div class="card"><span class="tag">RQ3</span><h3>결선 vs 비결선</h3><p>참여도·균형·의미 변화·수렴이 결선 4팀과 비결선 6팀에서 다른가?</p></div>
+    <div class="card"><span class="tag">RQ4</span><h3>타당도</h3><p>지표가 영 기준선, 발화 길이, 자료 처리·모델·언어 조건에 얼마나 강건한가?</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §1</div>
+</section>
+
+<!-- 8 Pipeline -->
+<section class="slide" data-title="방법 파이프라인">
+  <div class="kicker">방법</div>
+  <h2>채팅에서 검정까지 다섯 단계</h2>
+  <div class="body" style="flex-direction:column;justify-content:center;gap:30px">
+    <div class="pipe">
+      <div class="step"><div class="n">01</div><h3>파싱</h3><p>WhatsApp·Telegram 내보내기 정리, md5로 중복 파일 11개 제거, 시각은 KST</p></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">02</div><h3>발화 단위</h3><p>같은 화자가 5분 안에 보낸 메시지 병합<br><b>2,906 → 2,208 → 2,206</b></p></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">03</div><h3>임베딩</h3><p>multilingual-e5-base, L2 정규화 후 <b>평균 중심화</b><br>무작위 쌍 코사인 0.796 → −0.007</p></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">04</div><h3>지표</h3><p>drift, 학생–멘토 거리, 수렴, 정렬, 담화 다양성, 참여 Gini, 네트워크</p></div>
+      <div class="arrow">›</div>
+      <div class="step" style="background:#eef4fc"><div class="n">05</div><h3>순열 검정</h3><p>두 기준선 z, 팀 단위 정확 순열 + 멘토 그룹 블록 순열, BH 보정, 소표본 보정 Gini</p></div>
+    </div>
+    <p class="small">민감도용 모델: paraphrase-multilingual-MiniLM-L12-v2 · 평균 중심화 근거: Ethayarajh (2019) · 모든 코사인은 중심화 공간 값이므로 거리가 1을 넘을 수 있음</p>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §0, §2</div>
+</section>
+
+<!-- 9 Test design -->
+<section class="slide" data-title="검정 설계">
+  <div class="kicker">방법 · 검정 설계 (RQ3 n = 10: 결선 4, 비결선 6)</div>
+  <h2>작은 표본을 정직하게 다루는 네 가지 장치</h2>
+  <div class="body grid2" style="display:grid;gap:26px 44px;align-content:center">
+    <div class="card"><h3>두 가지 drift 기준선</h3><p>(a) <b>팀 전체 섞기</b>: 팀의 모든 발화에 단계 레이블을 섞음 (엄격)<br>(b) <b>인접 두 단계 풀링</b>: 두 단계 발화만 섞음<br>z = (관측 − 순열 평균) / 순열 SD, 200회</p></div>
+    <div class="card"><h3>멘토 그룹 블록 순열</h3><p>10팀이 멘토를 두 팀씩 공유: {H1,H8} {H2,H6} {H3,H4} {H5,H9} {H7,H10}. 결선팀 배치 구조를 유지하는 <b>120가지</b>만 순열 (팀 단위 정확 순열은 210가지)</p></div>
+    <div class="card"><h3>사전 지정 주지표 5개 + BH</h3><p>1인당 발화, 보정 Gini, 멘토 비중, drift z, 수렴 z. 나머지 18개는 탐색 지표. BH는 묶음 안에서, 팀 p·블록 p 각각</p></div>
+    <div class="card"><h3>소표본 보정 Gini</h3><p>관측 Gini − 같은 발화 수를 학생들이 균등 확률로 나눠 말할 때의 기대 Gini (모의실험 1,000회)</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §0, §2</div>
+</section>
+
+<!-- 10 RQ1 heatmaps -->
+<section class="slide" data-title="RQ1 drift">
+  <div class="kicker">RQ1 · 단계별 의미 변화</div>
+  <h2>가장 큰 전환은 오프라인 캠프 시작 (P3→P4)</h2>
+  <div class="body" style="gap:30px">
+    <div class="col"><div class="fig"><img src="assets/fig/fig11_drift_heatmap.png" alt="Fig 11 drift 원값 히트맵"></div><p class="small" style="text-align:center;margin-top:6px">원값: 평균 drift P1→P2 0.90, P3→P4 0.90, 나머지 0.76–0.78</p></div>
+    <div class="col"><div class="fig"><img src="assets/fig/fig27_drift_z_heatmap.png" alt="Fig 27 drift z 히트맵 (팀 전체 섞기)"></div><p class="small" style="text-align:center;margin-top:6px">기준선 z (a): P3→P4 평균 z = 4.07, 11팀 중 8팀 z &gt; 2</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.4, Fig 11, Fig 27</div>
+</section>
+
+<!-- 11 RQ1 baselines -->
+<section class="slide" data-title="RQ1 기준선">
+  <div class="kicker">RQ1 · 기준선 정의의 영향</div>
+  <h2>'기준선을 넘었다'는 기준선 정의에 달려 있다</h2>
+  <div class="body" style="gap:40px">
+    <div class="col" style="flex:1.25"><div class="fig" data-chart="drift"></div>
+      <p class="small" style="text-align:center"><span style="display:inline-block;width:14px;height:14px;background:#0066cc;border-radius:3px;vertical-align:-1px"></span> (a) 팀 전체 섞기 z &gt; 2 팀 수 &nbsp; <span style="display:inline-block;width:14px;height:14px;background:#9cc3ea;border-radius:3px;vertical-align:-1px"></span> (b) 인접 두 단계 풀링 z &gt; 2 팀 수 &nbsp; 회색: 분석 가능한 셀 수</p></div>
+    <div class="side" style="width:440px;gap:26px">
+      <div class="stat"><div class="big acc">31%</div><div class="bigl">(a) 팀 전체 섞기: 49셀 중 15셀</div></div>
+      <div class="stat"><div class="big" style="color:#7fb0e3">78%</div><div class="bigl">(b) 인접 두 단계 풀링: 49셀 중 38셀</div></div>
+      <p class="warnnote">두 정의 모두에서 <b>P3→P4가 가장 크다.</b> v1의 "70%, P3→P4 전 팀 초과"는 (b)만 쓴 결과라 철회.</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.4 표, Fig 23, Fig 27</div>
+</section>
+
+<!-- 12 RQ2 mentor share -->
+<section class="slide" data-title="RQ2 멘토 비중">
+  <div class="kicker">RQ2 · 학생–멘토 관계</div>
+  <h2>멘토 발화 비중은 P2–P3에서 가장 높았다</h2>
+  <div class="body" style="gap:40px">
+    <div class="col" style="flex:1.3"><div class="fig" data-chart="mentor"></div><p class="small" style="text-align:center">고등부 평균 멘토 발화 비중 (발화 단위 기준)</p></div>
+    <div class="side" style="gap:24px">
+      <p>초기에 높지 않았다. 온라인 과제가 시작된 P1–P2에 오히려 올라 <b>P2–P3 0.55</b>, 캠프 이후 약간 내려감.</p>
+      <p>결선팀은 P1을 빼고 모든 단계에서 낮았다.<br><b class="fin">P2 0.38</b> 대 <b class="oth">0.67</b> · <b class="fin">P4 0.35</b> 대 <b class="oth">0.57</b></p>
+      <p class="warnnote">v1의 "초기에 높고 개발 단계에서 줄어든다"는 수치와 반대였던 서술 오류. v2에서 정정.</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.2 (Fig 7c), §4 RQ2, §8</div>
+</section>
+
+<!-- 13 RQ2 distance -->
+<section class="slide" data-title="RQ2 학생–멘토 거리">
+  <div class="kicker">RQ2 · 학생–멘토 의미 거리</div>
+  <h2>개발 단계(P3)에서 학생과 멘토의 이야기가 가장 멀어진다</h2>
+  <div class="body" style="gap:40px">
+    <div class="fig" style="flex:1.4"><img src="assets/fig/fig15_student_mentor_distance.png" alt="Fig 15 학생–멘토 의미 거리"></div>
+    <div class="side" style="width:430px;gap:22px">
+      <p style="font-size:26px;color:var(--ink);font-variant-numeric:tabular-nums">0.72 → 0.91 → 0.86 → <b class="acc" style="font-size:34px">1.01</b> → 0.93 → 0.77</p>
+      <p>P3에서 학생은 기술 내용을, 멘토는 일정·제출 관리를 이야기해 의미 영역이 갈라지는 것으로 보임 (해석). 시상 단계에서 다시 가까워짐.</p>
+      <p>결선 여부와 차이 없음: g = 0.08, p = .89</p>
+      <p>우연 이상의 정렬은 <b>학생→학생 0.141</b>이 가장 크고 멘토→학생 0.059가 가장 작음 (Fig 19a)</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.5, Fig 15, Fig 19a</div>
+</section>
+
+<!-- 14 RQ3 headline -->
+<section class="slide" data-title="RQ3 핵심">
+  <div class="kicker">RQ3 · 결선 vs 비결선 · 가장 일관된 신호</div>
+  <h2>결선팀은 학생 한 명이 훨씬 많이 말했다</h2>
+  <div class="body" style="align-items:center;gap:80px">
+    <div class="stat"><div class="big fin" style="font-size:180px">47.2</div><div class="bigl"><b>결선 4팀</b> · 학생 1인당 발화 단위</div></div>
+    <div class="stat"><div class="big oth" style="font-size:180px">15.5</div><div class="bigl"><b>비결선 6팀</b> · 학생 1인당 발화 단위</div></div>
+    <div class="side" style="width:440px;gap:18px">
+      <table class="t"><tr><td>Hedges g</td><td><b>1.36</b></td></tr><tr><td>팀 단위 p (210)</td><td>.043</td></tr><tr><td>블록 p (120)</td><td>.067</td></tr><tr><td>BH q (팀 / 블록)</td><td>.21 / .33</td></tr><tr><td>수상 등급 ρ</td><td>0.50</td></tr></table>
+      <p class="small">결과 공지 전 자료. 보정 후 유의 아님. 함께 나타난 신호: 낮은 멘토 비중 (g = −0.97)</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.7 주지표 표</div>
+</section>
+
+<!-- 15 RQ3 table -->
+<section class="slide" data-title="RQ3 주지표 표">
+  <div class="kicker">RQ3 · 사전 지정 주지표 5개 (결과 공지 전 자료)</div>
+  <h2>참여 구조는 갈렸고, 임베딩 지표는 갈리지 않았다</h2>
+  <div class="body" style="flex-direction:column;justify-content:center;gap:22px">
+    <table class="t">
+      <tr><th>지표</th><th>결선 평균</th><th>비결선 평균</th><th>Hedges g</th><th>팀 단위 p</th><th>블록 p</th><th>BH q (팀/블록)</th><th>수상 등급 ρ</th></tr>
+      <tr class="hl"><td>학생 1인당 발화 단위</td><td>47.2</td><td>15.5</td><td>1.36</td><td>.043</td><td>.067</td><td>.21 / .33</td><td>0.50</td></tr>
+      <tr><td>소표본 보정 학생 Gini</td><td>0.080</td><td>0.154</td><td>−0.65</td><td>.32</td><td>.35</td><td>.54 / .58</td><td>−0.03</td></tr>
+      <tr class="hl"><td>멘토 비중</td><td>0.385</td><td>0.533</td><td>−0.97</td><td>.13</td><td>.18</td><td>.32 / .44</td><td>−0.59</td></tr>
+      <tr><td>drift z (팀 전체 섞기)</td><td>1.89</td><td>1.49</td><td>0.41</td><td>.50</td><td>.57</td><td>.63 / .71</td><td>0.17</td></tr>
+      <tr><td>수렴 z (n = 9)</td><td>−1.30</td><td>−0.85</td><td>−0.37</td><td>.73</td><td>.71</td><td>.73 / .71</td><td>−0.21</td></tr>
+    </table>
+    <p class="small">BH는 주지표 5개 안에서 적용. 블록 p는 팀 단위 p보다 조금씩 크며, .05 아래에 남는 지표는 없음. 모두 탐색적이며 예측·인과를 말하지 않음.</p>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.7 주지표 표, Fig 20–21</div>
+</section>
+
+<!-- 16 Gini -->
+<section class="slide" data-title="소표본 보정 Gini">
+  <div class="kicker">RQ3 · 참여 균형</div>
+  <h2>소표본 보정 후 Gini 효과는 절반으로 줄었다</h2>
+  <div class="body" style="gap:50px">
+    <div class="side" style="width:520px;gap:30px">
+      <div style="display:flex;align-items:flex-end;gap:26px">
+        <div class="stat"><div class="big" style="font-size:80px;color:var(--mute)">−1.37</div><div class="bigl">원 Gini g<br>p = .052</div></div>
+        <div style="font-size:40px;color:#c7c7cc;padding-bottom:64px">→</div>
+        <div class="stat"><div class="big acc" style="font-size:80px">−0.65</div><div class="bigl">보정 Gini g<br>p = .32</div></div>
+      </div>
+      <p>발화 수가 적으면 균등하게 말해도 Gini가 커진다. 결선팀의 '더 고른 참여'는 상당 부분 <b>더 많이 말해서 생긴 소표본 효과</b>.</p>
+      <p class="small">단계별로 보면 실제 쏠림은 P3–P4 (보정 Gini +0.12, +0.13)에서만 뚜렷.</p>
+    </div>
+    <div class="fig"><img src="assets/fig/fig07a_gini_vs_expected.png" alt="Fig 7a 단계별 관측 Gini와 균등 참여 기대값"></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.2 (Fig 7a–b), §3.7. 그림은 Fig 7의 a 패널만 잘라 사용</div>
+</section>
+
+<!-- 17 Network -->
+<section class="slide" data-title="참여 구조 네트워크">
+  <div class="kicker">RQ3 · 탐색 지표 · 응답 네트워크</div>
+  <h2>학생끼리 촘촘한 그물형 대 멘토 허브형</h2>
+  <div class="body" style="gap:36px">
+    <div class="fig" style="flex:1.6"><img src="assets/fig/fig08_networks.png" alt="Fig 8 팀별 응답 인접 네트워크 (파랑 학생, 빨강 멘토, 초록 교사)"></div>
+    <div class="side" style="width:400px;gap:20px">
+      <p><b>그물형</b>: H3·H4·H10<br><b>멘토 허브형</b>: H2·H8·H9 (H2 중심화 0.70)</p>
+      <p>상호성 (결과 공지 전): <b class="fin">0.944</b> 대 <b class="oth">0.797</b><br>g = 1.31, p = .057, 블록 p = .067</p>
+      <p class="small">30분 이내 화자 교대를 응답으로 근사. 상호성은 처리 방식에 따라 p가 .029–.095로 흔들리는 탐색 지표. 파랑 학생, 빨강 멘토, 초록 교사.</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §2, §3.3, §3.7 탐색 지표 표, §3.8, Fig 8</div>
+</section>
+
+<!-- 18 Convergence -->
+<section class="slide" data-title="수렴 기준선">
+  <div class="kicker">RQ4 · 의미 수렴의 타당도</div>
+  <h2>학생들은 우연보다 서로 <span class="acc">덜</span> 비슷하게 말했다</h2>
+  <div class="body" style="gap:44px">
+    <div class="fig" style="flex:1.3"><img src="assets/fig/fig22a_convergence_null.png" alt="Fig 22a 수렴도와 화자 섞기 기준선"></div>
+    <div class="side" style="width:460px;gap:22px">
+      <div class="stat"><div class="big" style="font-size:88px">10 / 39</div><div class="bigl">칸이 화자 섞기 기준선 하한(2.5%) 아래, 상한 위는 0칸</div></div>
+      <p>평균 수렴도: 관측 <b>0.214</b>, 기준선 0.278<br>수렴 z: 29셀 중 9셀 z &lt; −2, z &gt; 2는 0셀</p>
+      <p class="small">이 지표는 '팀이 수렴했다'보다 '개인차가 얼마나 남아 있나'에 가깝다. 단계가 지나도 단조 증가하는 수렴은 없음.</p>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.6 (Fig 16, 28), §3.8 (Fig 22). 그림은 Fig 22의 a 패널만 잘라 사용</div>
+</section>
+
+<!-- 19 Sensitivity -->
+<section class="slide" data-title="민감도 분석">
+  <div class="kicker">RQ4 · 민감도 분석 (Hedges g, 순열 100회)</div>
+  <h2>참여량과 멘토 비중은 어느 조건에서도 거의 같았다</h2>
+  <div class="body" style="flex-direction:column;justify-content:center;gap:18px">
+    <table class="t">
+      <tr><th>조건</th><th>1인당 발화 g (p / 블록 p)</th><th>보정 Gini</th><th>멘토 비중</th><th>drift z</th><th>수렴 z</th><th>상호성 g (p)</th></tr>
+      <tr><td>기본</td><td>1.36 (.043 / .067)</td><td>−0.65</td><td>−0.97</td><td>0.49</td><td>−0.31</td><td>1.31 (.057)</td></tr>
+      <tr><td>H1_S5 = 교사</td><td>1.34 (.048 / .075)</td><td>−0.58</td><td>−0.97</td><td>0.49</td><td>−0.31</td><td>1.31 (.057)</td></tr>
+      <tr><td>붙여넣은 로그 포함</td><td>1.36 (.043 / .067)</td><td>−0.65</td><td>−0.97</td><td>0.44</td><td>−0.29</td><td>1.31 (.057)</td></tr>
+      <tr><td>링크 전용 메시지 제외</td><td>1.33 (.043 / .067)</td><td>−0.55</td><td>−0.94</td><td>0.49</td><td>−0.58</td><td>1.63 (.029)</td></tr>
+      <tr><td>인사·맞장구 제거</td><td>1.39 (.043 / .067)</td><td>−0.66</td><td>−1.09</td><td>0.47</td><td>−0.25</td><td>1.08 (.081)</td></tr>
+      <tr><td>MiniLM 모델</td><td>1.36 (.043 / .067)</td><td>−0.65</td><td>−0.97</td><td>0.16</td><td>−0.74</td><td>1.31 (.057)</td></tr>
+      <tr><td>영어 발화만</td><td>1.36 (.043 / .067)</td><td>−0.32</td><td>−0.81</td><td>0.13</td><td>−0.72</td><td>1.10 (.095)</td></tr>
+    </table>
+    <p class="small">drift z·수렴 z는 모델·언어 조건에 따라 흔들림. 기본 조건 drift z g(0.49)와 주분석(0.41)의 차이는 순열 횟수(100 대 200)에 따른 몬테카를로 오차. 수렴도–발화 길이 ρ = −0.29, 5–80토큰 제한 순위 상관 ρ = 0.84.</p>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §3.8 (Fig 24, Fig 25)</div>
+</section>
+
+<!-- 20 Comparison table -->
+<section class="slide" data-title="독립 분석과의 비교">
+  <div class="kicker">독립 분석과의 비교 · v1 → v2</div>
+  <h2>같은 자료를 따로 분석한 연구팀과 대조해 고친 것</h2>
+  <div class="body" style="flex-direction:column;justify-content:center">
+    <table class="t">
+      <tr><th class="l">항목</th><th class="l">v1</th><th class="l">v2</th></tr>
+      <tr><td>멘토 비중 서술</td><td class="l">"초기에 높고 개발 단계에서 줄어든다"</td><td class="l">단계별 실제 값으로 서술 (v1은 우리 오류)</td></tr>
+      <tr><td>drift 기준선</td><td class="l">인접 두 단계 풀링 하나, "70%"</td><td class="l">두 기준선 모두 보고 (31% 대 78%)</td></tr>
+      <tr><td>팀 비교 지표</td><td class="l">drift·수렴 원값</td><td class="l">셀별 순열 z의 팀 평균 (셀 최소 5단위)</td></tr>
+      <tr><td>팀 독립성</td><td class="l">무시</td><td class="l">멘토 그룹 블록 순열 p를 모든 비교에 병기</td></tr>
+      <tr><td>지표 수</td><td class="l">19개 동등 취급</td><td class="l">주지표 5개 + 탐색 지표, BH는 묶음 안에서</td></tr>
+      <tr><td>상호성</td><td class="l">전체 기간, p = .048</td><td class="l">결과 공지 전, 탐색 지표 (p = .057)</td></tr>
+      <tr><td>참여 균형</td><td class="l">원 Gini</td><td class="l">소표본 보정 Gini</td></tr>
+    </table>
+    <p class="small" style="margin-top:14px">그 밖에 붙여넣은 로그 2단위 제외, 링크 전용 메시지·H1_S5 역할 민감도 추가, 가명 자료 하나와 상대 경로로 단독 재현, 공개 URL과 DOI 출처 표기.</p>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §8 표</div>
+</section>
+
+<!-- 21 Accepted / not / agreed -->
+<section class="slide" data-title="반영과 일치">
+  <div class="kicker">독립 분석과의 비교</div>
+  <h2>받아들인 것, 유지한 것, 양쪽이 일치한 것</h2>
+  <div class="body grid3" style="display:grid;align-content:center">
+    <div class="card"><span class="tag">받아들임</span><ul class="clean"><li>셀별 기준선 z</li><li>엄격한 최소 단위</li><li>붙여넣은 로그 처리</li><li>링크 전용 메시지 민감도</li><li>멘토 그룹 의존성 지적</li></ul></div>
+    <div class="card"><span class="tag">유지</span><ul class="clean"><li>e5 다국어 문장 임베딩 유지: LSA는 불용어 설정만 바꿔도 팀 순위 상관 0.72, e5와의 상관 0.32 이하</li><li>결선 라벨은 공식 발표 사용</li><li>팀 단위 검정과 효과크기 보고</li></ul></div>
+    <div class="card" style="background:#eef4fc"><span class="tag">양쪽 일치</span><ul class="clean"><li>P3→P4 전이가 가장 큼</li><li>학생 수렴은 오르지 않고 화자 섞기 기준선보다 낮음</li><li>학생–멘토 거리는 P3에서 최대</li><li>결선팀: 학생 참여↑, 멘토 비중↓</li></ul></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §8</div>
+</section>
+
+<!-- 22 Limitations -->
+<section class="slide" data-title="한계">
+  <div class="kicker">한계</div>
+  <h2>해석할 때 꼭 함께 말해야 할 한계</h2>
+  <div class="body grid3" style="display:grid;gap:24px 36px;align-content:center">
+    <div class="card"><h3>n = 10팀</h3><p>배치 210가지(블록 120)뿐이라 검정력이 매우 낮고 효과크기가 불안정. 결선은 앱 품질·발표·현장 평가 등 채팅 밖 요인으로 결정.</p></div>
+    <div class="card"><h3>멘토 그룹은 추정</h3><p>공유 가명 코드에서 추정한 다섯 그룹. 주최 측 확인 필요.</p></div>
+    <div class="card"><h3>H1_S5 역할 미확정</h3><p>학생/교사 판단 불가. 두 경우 모두 보고했고 결론은 같음 (보정 Gini g −0.65 → −0.58).</p></div>
+    <div class="card"><h3>H2 채팅 밖 활동</h3><p>WhatsApp 기록이 비어 Telegram 82개만 남음. 다른 협업 채널 언급이 있어 참여·네트워크·정렬 값이 과소·왜곡되었을 수 있음.</p></div>
+    <div class="card"><h3>M5는 혼자</h3><p>중등부 1팀뿐이라 비교에서 제외. 중등부 수상팀 채팅은 없음.</p></div>
+    <div class="card"><h3>그 밖에</h3><p>사람 질적 코딩 없음, 응답 관계는 30분 화자 교대로 근사, 번역본 민감도 미실시, 토픽은 k = 10에 의존.</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §0, §5</div>
+</section>
+
+<!-- 23 Implications -->
+<section class="slide" data-title="시사점">
+  <div class="kicker">논문을 위한 시사점</div>
+  <h2>RQ3는 참여 구조 중심으로, 임베딩은 방법론 기여로</h2>
+  <div class="body" style="gap:48px">
+    <div class="col" style="justify-content:center">
+      <ul class="clean">
+        <li><b>주 결과는 학생 발화량과 멘토 비중.</b> 모든 조건에서 강건하며 효과크기와 두 가지 p를 항상 함께 제시.</li>
+        <li><b>임베딩 지표는 "단계 구조는 포착하지만 성과 변별력은 약하다".</b> 높은 수렴이 곧 성과는 아니라는 선행연구와 맞음 (Duran et al., 2024; Weinberger et al., 2007).</li>
+        <li><b>기준선은 선택이 아니라 필수.</b> 정의에 따라 초과 비율이 31%와 78%로 갈림.</li>
+        <li><b>원 Gini는 보정해서 쓴다.</b> 소표본 효과가 효과크기를 약 두 배로 부풀림.</li>
+      </ul>
+    </div>
+    <div class="side" style="width:440px;gap:16px">
+      <div class="ph"><b>[문헌 보강 자리 1]</b> 참여량·발화량과 팀 성과의 관계</div>
+      <div class="ph"><b>[문헌 보강 자리 2]</b> 멘토·교사 개입 비중과 학생 주도성</div>
+      <div class="ph"><b>[문헌 보강 자리 3]</b> 임베딩 기반 수렴 지표의 변별 타당도</div>
+    </div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §4, §7-3</div>
+</section>
+
+<!-- 24 Next steps -->
+<section class="slide" data-title="다음 단계">
+  <div class="kicker">다음 단계</div>
+  <h2>논문화까지 남은 일</h2>
+  <div class="body grid3" style="display:grid;gap:24px 36px;align-content:center">
+    <div class="card"><span class="tag">1</span><h3>주최 측 확인</h3><p>멘토 그룹 배정, H1_S5 역할, H2의 채팅 밖 채널. 블록 순열과 H1 처리 확정.</p></div>
+    <div class="card"><span class="tag">2</span><h3>사람 질적 코딩</h3><p>층화 표본 223단위를 두 명이 과제 조정·아이디어 제시·사회적 대화로 코딩, κ 보고.</p></div>
+    <div class="card"><span class="tag">3</span><h3>참여 구조 중심 서술</h3><p>효과크기와 팀 p·블록 p를 항상 함께 제시.</p></div>
+    <div class="card"><span class="tag">4</span><h3>다층 정렬</h3><p>ALIGN으로 구문 정렬까지 계산해 Duran et al. (2024)과 직접 비교.</p></div>
+    <div class="card"><span class="tag">5–6</span><h3>사례 기술·연속 성과</h3><p>그물형 H10·H4 대 멘토 허브형 H8·H9 사례 대조. 주최 측 점수로 이진 결선 대체.</p></div>
+    <div class="card"><span class="tag">7</span><h3>윤리</h3><p>IRB와 주최 측 동의 범위 안에서만 사용, 원문 인용 없이 가명 결과만 제시.</p></div>
+  </div>
+  <div class="src">출처: 분석 설명자료 v2 §7</div>
+</section>
+
+<!-- 25 References A -->
+<section class="slide" data-title="참고문헌 1">
+  <div class="kicker">참고문헌 1 · 방법 설계와 개념의 근거</div>
+  <ol class="refs" style="margin-top:8px">
+    <li>Ethayarajh, K. (2019). How contextual are contextualized word representations? Comparing the geometry of BERT, ELMo, and GPT-2 embeddings. <i>Proceedings of EMNLP-IJCNLP 2019</i>, 55–65. <a href="https://doi.org/10.18653/v1/D19-1006" target="_blank" rel="noopener">https://doi.org/10.18653/v1/D19-1006</a></li>
+    <li>Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., &amp; Wei, F. (2024). <i>Multilingual E5 text embeddings: A technical report</i> (arXiv:2402.05672). <a href="https://doi.org/10.48550/arXiv.2402.05672" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2402.05672</a></li>
+    <li>Reimers, N., &amp; Gurevych, I. (2020). Making monolingual sentence embeddings multilingual using knowledge distillation. <i>Proceedings of EMNLP 2020</i>, 4512–4525. <a href="https://doi.org/10.18653/v1/2020.emnlp-main.365" target="_blank" rel="noopener">https://doi.org/10.18653/v1/2020.emnlp-main.365</a></li>
+    <li>Del Tredici, M., Fernández, R., &amp; Boleda, G. (2019). Short-term meaning shift: A distributional exploration. <i>Proceedings of NAACL-HLT 2019</i>, 2069–2075. <a href="https://doi.org/10.18653/v1/N19-1210" target="_blank" rel="noopener">https://doi.org/10.18653/v1/N19-1210</a></li>
+    <li>Antoniak, M., &amp; Mimno, D. (2018). Evaluating the stability of embedding-based word similarities. <i>TACL, 6</i>, 107–119. <a href="https://doi.org/10.1162/tacl_a_00008" target="_blank" rel="noopener">https://doi.org/10.1162/tacl_a_00008</a></li>
+    <li>Weinberger, A., Stegmann, K., &amp; Fischer, F. (2007). Knowledge convergence in collaborative learning: Concepts and assessment. <i>Learning and Instruction, 17</i>(4), 416–426. <a href="https://doi.org/10.1016/j.learninstruc.2007.03.007" target="_blank" rel="noopener">https://doi.org/10.1016/j.learninstruc.2007.03.007</a></li>
+    <li>Roschelle, J., &amp; Teasley, S. D. (1995). The construction of shared knowledge in collaborative problem solving. In C. O'Malley (Ed.), <i>Computer supported collaborative learning</i> (pp. 69–97). Springer. <a href="https://doi.org/10.1007/978-3-642-85098-1_5" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-642-85098-1_5</a></li>
+    <li>Pickering, M. J., &amp; Garrod, S. (2004). Toward a mechanistic psychology of dialogue. <i>Behavioral and Brain Sciences, 27</i>(2), 169–190. <a href="https://doi.org/10.1017/S0140525X04000056" target="_blank" rel="noopener">https://doi.org/10.1017/S0140525X04000056</a></li>
+    <li>French, D., Moulder, R., Ezema, K., von der Wense, K., &amp; D'Mello, S. K. (2025). Linguistic alignment predicts learning in small group tutoring sessions. <i>Findings of ACL: EMNLP 2025</i>, 15600–15611. <a href="https://doi.org/10.18653/v1/2025.findings-emnlp.844" target="_blank" rel="noopener">https://doi.org/10.18653/v1/2025.findings-emnlp.844</a></li>
+    <li>Graesser, A. C., Fiore, S. M., Greiff, S., Andrews-Todd, J., Foltz, P. W., &amp; Hesse, F. W. (2018). Advancing the science of collaborative problem solving. <i>Psychological Science in the Public Interest, 19</i>(2), 59–92. <a href="https://doi.org/10.1177/1529100618808244" target="_blank" rel="noopener">https://doi.org/10.1177/1529100618808244</a></li>
+    <li>OECD. (2017). PISA 2015 collaborative problem-solving framework. In <i>PISA 2015 assessment and analytical framework</i> (pp. 131–188). OECD Publishing. <a href="https://doi.org/10.1787/9789264281820-8-en" target="_blank" rel="noopener">https://doi.org/10.1787/9789264281820-8-en</a></li>
+    <li>Shaffer, D. W., Collier, W., &amp; Ruis, A. R. (2016). A tutorial on epistemic network analysis. <i>Journal of Learning Analytics, 3</i>(3), 9–45. <a href="https://doi.org/10.18608/jla.2016.33.3" target="_blank" rel="noopener">https://doi.org/10.18608/jla.2016.33.3</a></li>
+    <li>백재파. (2026). S-BERT 기반 프롬프트 유사도를 활용한 주제 이탈 텍스트 자동 검출 방안 연구: L2 한국어 작문 자동채점을 중심으로. <i>작문연구, 69</i>, 315–336. <a href="https://doi.org/10.31565/korrow.2026..69.009" target="_blank" rel="noopener">https://doi.org/10.31565/korrow.2026..69.009</a></li>
+  </ol>
+  <div class="src">출처: 분석 설명자료 v2 §6.1 (DOI는 2026-12-11 Crossref·doi.org에서 확인된 것으로 보고됨)</div>
+</section>
+
+<!-- 26 References B -->
+<section class="slide" data-title="참고문헌 2">
+  <div class="kicker">참고문헌 2 · 협업 담화와 팀 성과</div>
+  <ol class="refs" start="14" style="margin-top:8px">
+    <li>Duran, N. D., Paige, A., &amp; D'Mello, S. K. (2024). Multi-level linguistic alignment in a dynamic collaborative problem-solving task. <i>Cognitive Science, 48</i>(1), e13398. <a href="https://doi.org/10.1111/cogs.13398" target="_blank" rel="noopener">https://doi.org/10.1111/cogs.13398</a></li>
+    <li>Lix, K., Goldberg, A., Srivastava, S. B., &amp; Valentine, M. A. (2022). Aligning differences: Discursive diversity and team performance. <i>Management Science, 68</i>(11), 8430–8448. <a href="https://doi.org/10.1287/mnsc.2021.4274" target="_blank" rel="noopener">https://doi.org/10.1287/mnsc.2021.4274</a></li>
+    <li>Rosen, Z. P., &amp; Dale, R. (2024). BERTs of a feather: Studying inter- and intra-group communication via information theory and language models. <i>Behavior Research Methods, 56</i>(4), 3140–3160. <a href="https://doi.org/10.3758/s13428-023-02267-2" target="_blank" rel="noopener">https://doi.org/10.3758/s13428-023-02267-2</a></li>
+    <li>Dowell, N. M. M., Nixon, T. M., &amp; Graesser, A. C. (2019). Group communication analysis. <i>Behavior Research Methods, 51</i>(3), 1007–1041. <a href="https://doi.org/10.3758/s13428-018-1102-z" target="_blank" rel="noopener">https://doi.org/10.3758/s13428-018-1102-z</a></li>
+    <li>Dowell, N. M. M., Lin, Y., Godfrey, A., &amp; Brooks, C. (2020). Exploring the relationship between emergent sociocognitive roles, collaborative problem-solving skills, and outcomes. <i>Journal of Learning Analytics, 7</i>(1). <a href="https://doi.org/10.18608/jla.2020.71.4" target="_blank" rel="noopener">https://doi.org/10.18608/jla.2020.71.4</a></li>
+    <li>Tian, X., Griffith, A. E., Price, Z., Boyer, K. E., &amp; Tang, K. (2025). Investigating linguistic alignment in collaborative dialogue. <i>Language and Speech, 68</i>, 63–86. <a href="https://doi.org/10.1177/00238309241234565" target="_blank" rel="noopener">https://doi.org/10.1177/00238309241234565</a></li>
+    <li>Chua, Y., Dauwels, J., Rajalingam, P., Teo, C., &amp; Styles, S. (2025). Testing individual and group markers of collaboration in a team-based learning classroom. <i>Learning and Instruction, 100</i>, 102215. <a href="https://doi.org/10.1016/j.learninstruc.2025.102215" target="_blank" rel="noopener">https://doi.org/10.1016/j.learninstruc.2025.102215</a></li>
+    <li>Apel, H., Wlcek, M., Vayloyan, A., Alonso, R. G., Garbajosa, J., &amp; Gloor, P. A. (2026). Working on weekends and cursing increases performance: Measuring team success from WhatsApp messages. In <i>Artificial Intelligence and Networks for a Sustainable Future</i> (pp. 215–245). Springer. <a href="https://doi.org/10.1007/978-3-032-13458-5_13" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-032-13458-5_13</a></li>
+    <li>Zheng, L., Fan, Y., Gao, L., Huang, Z., Chen, B., &amp; Long, M. (2024). Using AI-empowered assessments and personalized recommendations to promote online collaborative learning performance. <i>Journal of Research on Technology in Education, 57</i>(4), 727–753. <a href="https://doi.org/10.1080/15391523.2024.2304066" target="_blank" rel="noopener">https://doi.org/10.1080/15391523.2024.2304066</a></li>
+    <li>Duran, N. D., Paxton, A., &amp; Fusaroli, R. (2019). ALIGN: Analyzing linguistic interactions with generalizable techNiques—A Python library. <i>Psychological Methods, 24</i>(4), 419–438. <a href="https://doi.org/10.1037/met0000206" target="_blank" rel="noopener">https://doi.org/10.1037/met0000206</a></li>
+    <li>임규연, 진명화, 정유진, 김혜준, 이다혜 (2023). 국내외 협력학습분석학 연구 동향에 대한 체계적 문헌고찰. <i>교육공학연구, 39</i>(4), 1081–1121. <a href="https://doi.org/10.17232/KSET.39.4.1081" target="_blank" rel="noopener">https://doi.org/10.17232/KSET.39.4.1081</a></li>
+    <li>Fischer, F., &amp; Mandl, H. (2005). Knowledge convergence in computer-supported collaborative learning: The role of external representation tools. <i>Journal of the Learning Sciences, 14</i>(3), 405–441. <a href="https://doi.org/10.1207/s15327809jls1403_3" target="_blank" rel="noopener">https://doi.org/10.1207/s15327809jls1403_3</a></li>
+  </ol>
+  <div class="src">출처: 분석 설명자료 v2 §6.2</div>
+</section>
+
+<!-- 27 Placeholder refs -->
+<section class="slide" data-title="추가 문헌 자리">
+  <div class="kicker">참고문헌 3 · 추가 예정</div>
+  <h2>주요 주장별 문헌 보강 자리</h2>
+  <div class="body grid2" style="display:grid;gap:22px 40px;align-content:center" id="extra-refs">
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>주장 A · 결선팀은 학생 발화량이 많다</b><br>[참고문헌 추가 자리: 참여량·발화량과 협업 성과]</div>
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>주장 B · 결선팀은 멘토 비중이 낮다</b><br>[참고문헌 추가 자리: 성인 촉진자 개입과 학생 주도성]</div>
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>주장 C · 임베딩 수렴·정렬 지표는 성과를 변별하지 못했다</b><br>[참고문헌 추가 자리: 수렴·정렬 지표의 변별 타당도]</div>
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>주장 D · 소표본에서 Gini와 효과크기는 불안정하다</b><br>[참고문헌 추가 자리: 소표본 불평등 지표 편향, 팀 수준 순열 검정]</div>
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>주장 E · P3→P4 오프라인 전환이 담화를 가장 크게 바꾼다</b><br>[참고문헌 추가 자리: 온라인·대면 혼합 협업의 담화 전환]</div>
+    <div class="ph" style="padding:22px 26px;font-size:21px"><b>그 밖의 문헌</b><br>[참고문헌 추가 자리]</div>
+  </div>
+  <div class="src">동료 제공 문헌을 넣을 자리. 이 슬라이드의 문구는 비워 둔 칸이며 근거가 아님</div>
+</section>
+
+<!-- 28 Closing -->
+<section class="slide title-slide" data-title="마무리">
+  <div class="kicker">정리</div>
+  <h1>결선 팀은 학생이 더 많이 말했다.<br><span style="color:var(--mute)">새 임베딩 지표는 두 집단을 가르지 못했다.</span></h1>
+  <div class="divline"></div>
+  <p class="lead">n = 10팀의 결과는 가설을 만드는 근거이지, 확증이 아니다.</p>
+  <p class="small" style="margin-top:28px">질문과 논의 · 이용한 (Yong-Han Lee)</p>
+</section>
+
+</div></div>
+<script src="assets/charts.js"></script>
+<script src="assets/deck.js"></script>
+</body>
+</html>

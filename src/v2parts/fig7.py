@@ -1,0 +1,23 @@
+# %%
+gp = stu.groupby(["team", "phase6"]).speaker.value_counts().groupby(level=[0, 1]).apply(gini).unstack()
+gx = stu.groupby(["team", "phase6"]).speaker.value_counts().groupby(level=[0, 1]).apply(lambda v: gini_excess(v.values)).unstack()
+ms = units.groupby(["team", "phase6"]).role.apply(lambda r: (r == "mentor").mean()).unstack()
+fig, ax = plt.subplots(1, 3, figsize=(18, 4.5))
+hp = gp.reindex(H)
+ax[0].plot(PHASES, hp.mean(), "o-", label="observed Gini (mean of H teams)")
+ax[0].plot(PHASES, (hp - gx.reindex(H)).mean(), "s--", label="expected if students spoke equally")
+ax[0].legend(); ax[0].set_title("Fig 7a. Student Gini by phase vs small-n expectation")
+for t in TEAMS:
+    if t in gx.index: ax[1].plot(gx.columns, gx.loc[t], style(t), marker="o", label=t)
+    ax[2].plot(ms.columns, ms.loc[t], style(t), marker="o", label=t)
+ax[1].axhline(0, color="k", lw=.8); ax[1].set_title("Fig 7b. Small-n corrected Gini (observed - expected)")
+for f, lab in [(1, "finalist mean"), (0, "other mean")]:
+    ax[2].plot(ms.columns, ms.loc[[t for t in H if FINAL.get(t, 0) == f]].mean(), "k-" if f else "k:", lw=3, label=lab)
+ax[2].set_title("Fig 7c. Mentor share of units by phase (RQ2)"); ax[2].legend(ncol=2, fontsize=7); ax[1].legend(ncol=2, fontsize=7)
+save("fig07_balance_by_phase")
+gp.round(3).to_csv(RES / "gini_by_phase.csv"); gx.round(3).to_csv(RES / "gini_excess_by_phase.csv"); ms.round(3).to_csv(RES / "mentor_share_by_phase.csv")
+msH = ms.reindex(H)
+print("mentor share by phase, H-team mean (n teams):", {p: f"{msH[p].mean():.3f} ({msH[p].notna().sum()})" for p in PHASES})
+print("finalist mean:", msH[[FINAL.get(t, 0) == 1 for t in H]].mean().round(3).to_dict())
+print("other mean:   ", msH[[FINAL.get(t, 0) == 0 for t in H]].mean().round(3).to_dict())
+print("Gini by phase (H mean): observed", hp.mean().round(3).to_dict(), "| excess", gx.reindex(H).mean().round(3).to_dict())

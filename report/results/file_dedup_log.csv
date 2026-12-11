@@ -1,0 +1,25 @@
+file,team,platform,status
+2261e7fa,H2,telegram,used
+77c472f3,H6,telegram,used
+2d1a8797,H1,whatsapp,used
+64ac560c,H2,whatsapp,used
+538b7296,H3,whatsapp,used
+540d96c6,H4,whatsapp,used
+1e069f45,H5,whatsapp,used
+b5083275,H6,whatsapp,used
+d1870f87,H7,whatsapp,used
+31cc1066,H8,whatsapp,used
+4a61ed15,H9,whatsapp,used
+fb40a633,H10,whatsapp,used
+15afbedf,M5,whatsapp,used
+03a86da1,-,-,same content as b5083275 (ignored)
+1c0665ea,-,-,same content as 4a61ed15 (ignored)
+1eef3320,-,-,same content as 31cc1066 (ignored)
+428a3072,-,-,same content as 1e069f45 (ignored)
+4ec16274,-,-,same content as 540d96c6 (ignored)
+a6fe5b5a,-,-,same content as 64ac560c (ignored)
+a732b86c,-,-,same content as fb40a633 (ignored)
+aae8ad3b,-,-,same content as 538b7296 (ignored)
+b062dbf9,-,-,same content as d1870f87 (ignored)
+cd16bb61,-,-,same content as 2d1a8797 (ignored)
+f2d614d5,-,-,same content as 15afbedf (ignored)

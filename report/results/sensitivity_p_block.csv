@@ -1,0 +1,7 @@
+,base,H1_S5 as teacher,pasted logs included,link-only dropped,phatic removed (F2),MiniLM model,English-only units
+student_units_per_student,0.067,0.075,0.067,0.067,0.067,0.067,0.067
+gini_excess,0.35,0.408,0.358,0.383,0.333,0.35,0.558
+mentor_share,0.175,0.175,0.175,0.183,0.15,0.175,0.258
+drift_z,0.483,0.483,0.525,0.475,0.458,0.767,0.883
+conv_z,0.767,0.767,0.858,0.383,0.65,0.3,0.242
+reciprocity,0.067,0.067,0.067,0.033,0.1,0.067,0.142
