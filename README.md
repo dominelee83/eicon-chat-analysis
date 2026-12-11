@@ -19,7 +19,8 @@ e-ICON 국제 대회에 참가한 학생 팀(고등부 H1–H10, 중등부 M5)�
 ├── eicon_report.pdf        발표 슬라이드 PDF
 ├── assets/                 슬라이드용 CSS·JS·그림, data/(차트용 집계 데이터 JSON·data.js)
 ├── notebook/
-│   └── analysis.ipynb      분석 노트북 (실행 결과 저장본)
+│   ├── analysis.ipynb      분석 노트북 (실행 결과 저장본)
+│   └── analysis_colab.ipynb Google Colab 실행용 노트북 (출력 제거)
 ├── report/
 │   ├── 분석_설명자료.md     분석 설명 보고서 (v2)
 │   ├── 분석_설명자료.docx   분석 설명 보고서 (v2, Word)
@@ -32,7 +33,9 @@ e-ICON 국제 대회에 참가한 학생 팀(고등부 H1–H10, 중등부 M5)�
 ## 데이터와 개인정보
 
 - 원본 채팅 자료와 가명 처리한 대화 CSV는 학생·멘토의 개인정보 보호를 위해 이 저장소에 넣지 않았습니다.
+- 개인정보를 삭제한 채팅 CSV(`eicon_messages_deid.csv`, Colab 노트북이 읽는 자료)도 이 공개 저장소에는 포함하지 않았습니다.
 - 그래서 `notebook/analysis.ipynb`는 저장해 둔 실행 결과(표와 그림)를 보는 용도이며, 대화 자료 없이는 처음부터 다시 실행할 수 없습니다.
+- `notebook/analysis_colab.ipynb`는 Google Colab에서 실행하도록 만든 노트북이며 출력은 지워져 있습니다. 실행하려면 별도로 제공되는 `eicon_messages_deid.csv`가 필요합니다.
 - 노트북, 보고서, 결과표, 그림에 나오는 참여자는 모두 가명(예: H1_S1) 또는 팀 코드로만 표시되어 있고, 대화 원문은 들어 있지 않습니다.
 
 ## 라이선스

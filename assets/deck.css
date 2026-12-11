@@ -147,3 +147,5 @@ body.print .step .more{display:block;font-size:15px}
 .claims .card{padding:20px 24px}
 .claims .card h3{font-size:21px;margin-bottom:6px}
 .claims .card p{font-size:16.5px;line-height:1.45}
+
+code{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.05);padding:1px 6px;border-radius:5px;color:var(--ink)}
