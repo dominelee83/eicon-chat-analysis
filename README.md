@@ -7,15 +7,17 @@ e-ICON 국제 대회에 참가한 학생 팀(고등부 H1–H10, 중등부 M5)�
 - 발표 슬라이드(index.html): https://dominelee83.github.io/eicon-chat-analysis/
 - PDF판: https://dominelee83.github.io/eicon-chat-analysis/eicon_report.pdf
 
+발표 슬라이드는 29장이며, 순수 JavaScript와 SVG로 만든 인터랙티브 차트가 들어 있습니다(추가 라이브러리 없이 동작). `index.html`을 내려받아 브라우저에서 직접 열어도(오프라인) 똑같이 동작합니다.
+
 슬라이드는 방향키나 클릭으로 넘길 수 있고, 주소 끝의 `#번호`로 특정 슬라이드를 바로 열 수 있습니다.
 
 ## 폴더 구성
 
 ```
 .
-├── index.html              발표 슬라이드 (28장)
+├── index.html              발표 슬라이드 (29장, 인터랙티브)
 ├── eicon_report.pdf        발표 슬라이드 PDF
-├── assets/                 슬라이드용 CSS·JS·그림
+├── assets/                 슬라이드용 CSS·JS·그림, data/(차트용 집계 데이터 JSON·data.js)
 ├── notebook/
 │   └── analysis.ipynb      분석 노트북 (실행 결과 저장본)
 ├── report/

@@ -1,0 +1,553 @@
+{
+ "transitions": [
+  "P0→P1",
+  "P1→P2",
+  "P2→P3",
+  "P3→P4",
+  "P4→P5"
+ ],
+ "cells": [
+  {
+   "team": "H1",
+   "tr": "P0→P1",
+   "raw": 0.966,
+   "z_team": 1.03,
+   "z_pair": 3.12,
+   "n_a": 8,
+   "n_b": 72
+  },
+  {
+   "team": "H1",
+   "tr": "P1→P2",
+   "raw": 0.886,
+   "z_team": 1.38,
+   "z_pair": 4.96,
+   "n_a": 72,
+   "n_b": 25
+  },
+  {
+   "team": "H1",
+   "tr": "P2→P3",
+   "raw": 0.784,
+   "z_team": -0.5,
+   "z_pair": 0.97,
+   "n_a": 25,
+   "n_b": 24
+  },
+  {
+   "team": "H1",
+   "tr": "P3→P4",
+   "raw": 0.951,
+   "z_team": 1.09,
+   "z_pair": 2.73,
+   "n_a": 24,
+   "n_b": 24
+  },
+  {
+   "team": "H1",
+   "tr": "P4→P5",
+   "raw": 0.709,
+   "z_team": -1.33,
+   "z_pair": 0.95,
+   "n_a": 24,
+   "n_b": 11
+  },
+  {
+   "team": "H2",
+   "tr": "P0→P1",
+   "raw": null,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "H2",
+   "tr": "P1→P2",
+   "raw": 0.773,
+   "z_team": 0.07,
+   "z_pair": 0.37,
+   "n_a": 7,
+   "n_b": 9
+  },
+  {
+   "team": "H2",
+   "tr": "P2→P3",
+   "raw": 0.799,
+   "z_team": 0.76,
+   "z_pair": 1.91,
+   "n_a": 9,
+   "n_b": 12
+  },
+  {
+   "team": "H2",
+   "tr": "P3→P4",
+   "raw": 0.771,
+   "z_team": 1.88,
+   "z_pair": 3.47,
+   "n_a": 12,
+   "n_b": 29
+  },
+  {
+   "team": "H2",
+   "tr": "P4→P5",
+   "raw": 0.904,
+   "z_team": 2.49,
+   "z_pair": 3.07,
+   "n_a": 29,
+   "n_b": 9
+  },
+  {
+   "team": "H3",
+   "tr": "P0→P1",
+   "raw": 0.943,
+   "z_team": 0.05,
+   "z_pair": 2.4,
+   "n_a": 5,
+   "n_b": 47
+  },
+  {
+   "team": "H3",
+   "tr": "P1→P2",
+   "raw": 1.358,
+   "z_team": 4.18,
+   "z_pair": 8.12,
+   "n_a": 47,
+   "n_b": 26
+  },
+  {
+   "team": "H3",
+   "tr": "P2→P3",
+   "raw": 0.696,
+   "z_team": -1.41,
+   "z_pair": 1.12,
+   "n_a": 26,
+   "n_b": 114
+  },
+  {
+   "team": "H3",
+   "tr": "P3→P4",
+   "raw": 1.175,
+   "z_team": 5.56,
+   "z_pair": 7.7,
+   "n_a": 114,
+   "n_b": 102
+  },
+  {
+   "team": "H3",
+   "tr": "P4→P5",
+   "raw": 0.742,
+   "z_team": -1.06,
+   "z_pair": 2.36,
+   "n_a": 102,
+   "n_b": 23
+  },
+  {
+   "team": "H4",
+   "tr": "P0→P1",
+   "raw": 0.81,
+   "z_team": -1.32,
+   "z_pair": 2.1,
+   "n_a": 10,
+   "n_b": 21
+  },
+  {
+   "team": "H4",
+   "tr": "P1→P2",
+   "raw": 0.97,
+   "z_team": 0.62,
+   "z_pair": 3.95,
+   "n_a": 21,
+   "n_b": 47
+  },
+  {
+   "team": "H4",
+   "tr": "P2→P3",
+   "raw": 1.204,
+   "z_team": 4.33,
+   "z_pair": 7.46,
+   "n_a": 47,
+   "n_b": 133
+  },
+  {
+   "team": "H4",
+   "tr": "P3→P4",
+   "raw": 0.964,
+   "z_team": 3.32,
+   "z_pair": 7.95,
+   "n_a": 133,
+   "n_b": 129
+  },
+  {
+   "team": "H4",
+   "tr": "P4→P5",
+   "raw": 0.925,
+   "z_team": 1.34,
+   "z_pair": 7.54,
+   "n_a": 129,
+   "n_b": 56
+  },
+  {
+   "team": "H5",
+   "tr": "P0→P1",
+   "raw": null,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "H5",
+   "tr": "P1→P2",
+   "raw": 0.902,
+   "z_team": 1.92,
+   "z_pair": 3.63,
+   "n_a": 16,
+   "n_b": 17
+  },
+  {
+   "team": "H5",
+   "tr": "P2→P3",
+   "raw": 0.647,
+   "z_team": 1.17,
+   "z_pair": 2.27,
+   "n_a": 17,
+   "n_b": 54
+  },
+  {
+   "team": "H5",
+   "tr": "P3→P4",
+   "raw": 0.715,
+   "z_team": 5.12,
+   "z_pair": 5.49,
+   "n_a": 54,
+   "n_b": 50
+  },
+  {
+   "team": "H5",
+   "tr": "P4→P5",
+   "raw": 0.481,
+   "z_team": -0.92,
+   "z_pair": 0.22,
+   "n_a": 50,
+   "n_b": 13
+  },
+  {
+   "team": "H6",
+   "tr": "P0→P1",
+   "raw": null,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "H6",
+   "tr": "P1→P2",
+   "raw": 0.713,
+   "z_team": -0.83,
+   "z_pair": 1.55,
+   "n_a": 21,
+   "n_b": 9
+  },
+  {
+   "team": "H6",
+   "tr": "P2→P3",
+   "raw": 0.8,
+   "z_team": -0.45,
+   "z_pair": 2.56,
+   "n_a": 9,
+   "n_b": 12
+  },
+  {
+   "team": "H6",
+   "tr": "P3→P4",
+   "raw": 0.984,
+   "z_team": 1.95,
+   "z_pair": 2.92,
+   "n_a": 12,
+   "n_b": 28
+  },
+  {
+   "team": "H6",
+   "tr": "P4→P5",
+   "raw": 0.76,
+   "z_team": 0.16,
+   "z_pair": 1.36,
+   "n_a": 28,
+   "n_b": 16
+  },
+  {
+   "team": "H7",
+   "tr": "P0→P1",
+   "raw": 0.769,
+   "z_team": -0.57,
+   "z_pair": 2.18,
+   "n_a": 8,
+   "n_b": 31
+  },
+  {
+   "team": "H7",
+   "tr": "P1→P2",
+   "raw": 1.049,
+   "z_team": 2.97,
+   "z_pair": 5.09,
+   "n_a": 31,
+   "n_b": 42
+  },
+  {
+   "team": "H7",
+   "tr": "P2→P3",
+   "raw": 0.72,
+   "z_team": 0.69,
+   "z_pair": 2.54,
+   "n_a": 42,
+   "n_b": 49
+  },
+  {
+   "team": "H7",
+   "tr": "P3→P4",
+   "raw": 1.057,
+   "z_team": 5.43,
+   "z_pair": 6.08,
+   "n_a": 49,
+   "n_b": 63
+  },
+  {
+   "team": "H7",
+   "tr": "P4→P5",
+   "raw": null,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "H8",
+   "tr": "P0→P1",
+   "raw": 0.651,
+   "z_team": -1.16,
+   "z_pair": 2.25,
+   "n_a": 14,
+   "n_b": 19
+  },
+  {
+   "team": "H8",
+   "tr": "P1→P2",
+   "raw": 0.873,
+   "z_team": 0.3,
+   "z_pair": 1.59,
+   "n_a": 19,
+   "n_b": 9
+  },
+  {
+   "team": "H8",
+   "tr": "P2→P3",
+   "raw": 1.099,
+   "z_team": 2.25,
+   "z_pair": 2.56,
+   "n_a": 9,
+   "n_b": 35
+  },
+  {
+   "team": "H8",
+   "tr": "P3→P4",
+   "raw": 0.992,
+   "z_team": 3.13,
+   "z_pair": 4.05,
+   "n_a": 35,
+   "n_b": 23
+  },
+  {
+   "team": "H8",
+   "tr": "P4→P5",
+   "raw": 0.698,
+   "z_team": -0.82,
+   "z_pair": 2.45,
+   "n_a": 23,
+   "n_b": 11
+  },
+  {
+   "team": "H9",
+   "tr": "P0→P1",
+   "raw": null,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "H9",
+   "tr": "P1→P2",
+   "raw": 0.872,
+   "z_team": 1.16,
+   "z_pair": 3.67,
+   "n_a": 13,
+   "n_b": 11
+  },
+  {
+   "team": "H9",
+   "tr": "P2→P3",
+   "raw": 0.842,
+   "z_team": 1.76,
+   "z_pair": 3.32,
+   "n_a": 11,
+   "n_b": 28
+  },
+  {
+   "team": "H9",
+   "tr": "P3→P4",
+   "raw": 0.886,
+   "z_team": 5.32,
+   "z_pair": 5.61,
+   "n_a": 28,
+   "n_b": 40
+  },
+  {
+   "team": "H9",
+   "tr": "P4→P5",
+   "raw": 0.834,
+   "z_team": 1.42,
+   "z_pair": 2.32,
+   "n_a": 40,
+   "n_b": 7
+  },
+  {
+   "team": "H10",
+   "tr": "P0→P1",
+   "raw": 0.779,
+   "z_team": 0.34,
+   "z_pair": 4.57,
+   "n_a": 17,
+   "n_b": 31
+  },
+  {
+   "team": "H10",
+   "tr": "P1→P2",
+   "raw": 0.798,
+   "z_team": 2.64,
+   "z_pair": 5.63,
+   "n_a": 31,
+   "n_b": 123
+  },
+  {
+   "team": "H10",
+   "tr": "P2→P3",
+   "raw": 0.428,
+   "z_team": 2.1,
+   "z_pair": 5.37,
+   "n_a": 123,
+   "n_b": 150
+  },
+  {
+   "team": "H10",
+   "tr": "P3→P4",
+   "raw": 0.779,
+   "z_team": 7.23,
+   "z_pair": 7.14,
+   "n_a": 150,
+   "n_b": 95
+  },
+  {
+   "team": "H10",
+   "tr": "P4→P5",
+   "raw": 0.853,
+   "z_team": null,
+   "z_pair": null,
+   "n_a": null,
+   "n_b": null
+  },
+  {
+   "team": "M5",
+   "tr": "P0→P1",
+   "raw": 0.519,
+   "z_team": -2.23,
+   "z_pair": 0.47,
+   "n_a": 5,
+   "n_b": 10
+  },
+  {
+   "team": "M5",
+   "tr": "P1→P2",
+   "raw": 0.729,
+   "z_team": 0.63,
+   "z_pair": 3.4,
+   "n_a": 10,
+   "n_b": 39
+  },
+  {
+   "team": "M5",
+   "tr": "P2→P3",
+   "raw": 0.377,
+   "z_team": -0.09,
+   "z_pair": 2.52,
+   "n_a": 39,
+   "n_b": 77
+  },
+  {
+   "team": "M5",
+   "tr": "P3→P4",
+   "raw": 0.599,
+   "z_team": 4.73,
+   "z_pair": 6.01,
+   "n_a": 77,
+   "n_b": 56
+  },
+  {
+   "team": "M5",
+   "tr": "P4→P5",
+   "raw": 0.769,
+   "z_team": 1.79,
+   "z_pair": 1.81,
+   "n_a": 56,
+   "n_b": 14
+  }
+ ],
+ "summary": [
+  {
+   "transition": "P0→P1",
+   "cells": 7,
+   "mean_drift": 0.777,
+   "mean_z_team": -0.553,
+   "mean_z_pair": 2.442,
+   "z2_team": 0,
+   "z2_pair": 6
+  },
+  {
+   "transition": "P1→P2",
+   "cells": 11,
+   "mean_drift": 0.902,
+   "mean_z_team": 1.369,
+   "mean_z_pair": 3.815,
+   "z2_team": 3,
+   "z2_pair": 8
+  },
+  {
+   "transition": "P2→P3",
+   "cells": 11,
+   "mean_drift": 0.763,
+   "mean_z_team": 0.964,
+   "mean_z_pair": 2.964,
+   "z2_team": 3,
+   "z2_pair": 8
+  },
+  {
+   "transition": "P3→P4",
+   "cells": 11,
+   "mean_drift": 0.898,
+   "mean_z_team": 4.07,
+   "mean_z_pair": 5.377,
+   "z2_team": 8,
+   "z2_pair": 11
+  },
+  {
+   "transition": "P4→P5",
+   "cells": 9,
+   "mean_drift": 0.758,
+   "mean_z_team": 0.341,
+   "mean_z_pair": 2.454,
+   "z2_team": 1,
+   "z2_pair": 5
+  }
+ ]
+}

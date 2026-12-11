@@ -1,0 +1,64 @@
+{
+ "teams": {
+  "H1": {
+   "units_total": 154,
+   "active_days": 24,
+   "offline_share": 0.162,
+   "mentor_share": 0.506
+  },
+  "H2": {
+   "units_total": 63,
+   "active_days": 17,
+   "offline_share": 0.556,
+   "mentor_share": 0.587
+  },
+  "H3": {
+   "units_total": 310,
+   "active_days": 26,
+   "offline_share": 0.381,
+   "mentor_share": 0.455
+  },
+  "H4": {
+   "units_total": 378,
+   "active_days": 30,
+   "offline_share": 0.442,
+   "mentor_share": 0.294
+  },
+  "H5": {
+   "units_total": 145,
+   "active_days": 19,
+   "offline_share": 0.4,
+   "mentor_share": 0.469
+  },
+  "H6": {
+   "units_total": 87,
+   "active_days": 22,
+   "offline_share": 0.506,
+   "mentor_share": 0.609
+  },
+  "H7": {
+   "units_total": 195,
+   "active_days": 22,
+   "offline_share": 0.333,
+   "mentor_share": 0.349
+  },
+  "H8": {
+   "units_total": 105,
+   "active_days": 20,
+   "offline_share": 0.267,
+   "mentor_share": 0.648
+  },
+  "H9": {
+   "units_total": 96,
+   "active_days": 21,
+   "offline_share": 0.458,
+   "mentor_share": 0.615
+  },
+  "H10": {
+   "units_total": 419,
+   "active_days": 28,
+   "offline_share": 0.234,
+   "mentor_share": 0.203
+  }
+ }
+}
